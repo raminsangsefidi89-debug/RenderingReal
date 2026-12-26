@@ -72,10 +72,10 @@ def main():
     job = load_json(a.job) if a.job else {}
 
     media = job.get('media') or a.media
-    if not media:
-        ap.error('--media or job.media is required')
     text = job.get('text', a.text)
     mode = job.get('mode', a.mode)
+    if not media and mode != 'story':
+        ap.error('--media or job.media is required (story uses the configured background)')
     ratio = job.get('ratio') or a.ratio or cfg['render']['default_ratio']
     brand = a.brand if a.brand is not None else job.get('brand', cfg['brand']['text'])
     caption_mode = bool(job.get('caption_mode', a.caption))
@@ -96,7 +96,7 @@ def main():
     if mode == 'story':
         # Story: fixed bg video + story text; loop length = music loop.
         story_bg = cfg['story']['background_video']
-        media = job.get('media') or story_bg
+        media = job.get('media') or a.media or story_bg
         ratio = '9:16'
 
     opts = {
