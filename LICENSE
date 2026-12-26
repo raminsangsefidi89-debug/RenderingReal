@@ -1,0 +1,131 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+==================================================
+
+Project: RenderingReel / RenderingReal
+Copyright (c) 2025-2026 raminsangsefidi89-debug ("the Owner")
+Contact: raminsangsefidi89-debug (GitHub) — https://github.com/raminsangsefidi89-debug
+
+خلاصه فارسی: این نرم‌افزار اختصاصی و متعلق به مالک است. هیچ‌کس جز مالک
+حق کپی، دانلود، اجرا، استفاده، تغییر، انتشار، فروش، یا آموزش (fine-tune)
+ندارد. هرگونه استفاده بدون اجازه کتبی مالک ممنوع است.
+
+--------------------------------------------------------------------------------
+1. OWNERSHIP
+--------------------------------------------------------------------------------
+This repository, including but not limited to all source code, scripts,
+configuration files, text, fonts, images, videos, audio, generated media,
+documentation, prompts, workflows, and any other content contained herein
+(collectively, "the Software"), is the exclusive proprietary property of the
+Owner and is protected by copyright and other intellectual-property laws.
+
+The Software is NOT open source. It is NOT licensed under any open-source
+license (MIT, Apache, GPL, BSD, or otherwise). No license, express or implied,
+is granted except as expressly and narrowly set out in Section 4 below.
+
+--------------------------------------------------------------------------------
+2. PROHIBITED ACTS
+--------------------------------------------------------------------------------
+Without the prior written permission of the Owner, no person or entity
+(a "Third Party") may, in whole or in part:
+
+  a) copy, clone, download, mirror, fork, or archive the Software or any part
+     of it, by any means, including automated scraping, mirroring, or bulk
+     download of this repository;
+  b) run, execute, deploy, or use the Software, or any derivative of it, for
+     any purpose — personal, educational, commercial, or otherwise;
+  c) modify, adapt, translate, refactor, or create derivative works of the
+     Software;
+  d) distribute, publish, sublicense, sell, rent, lease, lend, host, or
+     otherwise make the Software available to any Third Party, including by
+     uploading it to any public or private repository, model hub, or file
+     sharing service;
+  e) remove, alter, obscure, or circumvent this license, any copyright notice,
+     watermark, branding identifier, or any technical protection measure;
+  f) use the Software, its outputs, or any part of it to train, fine-tune,
+     distil, or otherwise develop any machine-learning model or dataset;
+  g) use the Software's name, brand, or assets ("DOKHTAARI", the fonts, the
+     media library, the workflows) to imply endorsement, partnership, or
+     affiliation with the Owner.
+
+--------------------------------------------------------------------------------
+3. NO EXCEPTIONS BY SILENCE
+--------------------------------------------------------------------------------
+Public visibility of this repository on any platform does NOT grant any right.
+The absence of a license badge, or the presence of an open-source license file
+anywhere in this repository, does not grant rights over the Owner's own
+material. Where an open-source license file exists, it applies solely and
+exclusively to the third-party component in that component's own directory.
+
+--------------------------------------------------------------------------------
+4. LIMITED PERMISSION
+--------------------------------------------------------------------------------
+The Owner, and only the Owner or persons holding the Owner's written
+authorisation, may:
+
+  a) access, copy, run, modify, and distribute the Software for any purpose;
+  b) grant limited rights to collaborators or contractors, provided each such
+     grant is in writing and is limited in time, scope, and purpose;
+  c) publish the Software, or parts of it, under whatever terms the Owner
+     chooses.
+
+Any permission granted by the Owner is personal, non-exclusive,
+non-transferable, revocable at will, and effective only for the exact scope
+stated in the Owner's written permission.
+
+--------------------------------------------------------------------------------
+5. THIRD-PARTY COMPONENTS
+--------------------------------------------------------------------------------
+The Software incorporates or bundles third-party components that are governed
+by their own licenses and are excluded from the restrictions above to the
+extent their own licenses require. This includes, without limitation, the
+`vendor/Audio8-Persian-TTS` directory (Apache License 2.0, see its LICENSE and
+NOTICE files), and any bundled fonts (Doran, Estedad, Vazirmatn, IRANSansX,
+Noto Color Emoji), each of which remains governed by its own license terms.
+Nothing in this License restricts any right a recipient has directly under
+those third-party licenses.
+
+--------------------------------------------------------------------------------
+6. NO WARRANTY
+--------------------------------------------------------------------------------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. THE OWNER SHALL
+NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH
+THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--------------------------------------------------------------------------------
+7. ENFORCEMENT AND REMEDIES
+--------------------------------------------------------------------------------
+Any unauthorised act described in Section 2 is a breach of this License and an
+infringement of the Owner's copyright. The Owner reserves the right to pursue
+all available remedies, including injunctive relief, statutory and actual
+damages, and takedown requests with any hosting provider, platform, or model
+hub. Every copied, hosted, or derived version must be deleted upon the Owner's
+written demand.
+
+--------------------------------------------------------------------------------
+8. GOVERNING LAW
+--------------------------------------------------------------------------------
+This License is governed by the laws of the Islamic Republic of Iran, without
+regard to its conflict-of-laws rules, and by any mandatory provisions of the
+international copyright treaties applicable to the Owner's work. Any dispute
+shall be brought before the competent courts of that jurisdiction.
+
+--------------------------------------------------------------------------------
+9. TERMINATION
+--------------------------------------------------------------------------------
+Any permission granted under Section 4 terminates automatically, without notice,
+on the first breach of this License. On termination, the breaching party must
+immediately cease all use of the Software and destroy every copy in its
+possession or control, and certify that destruction in writing.
+
+--------------------------------------------------------------------------------
+10. ENTIRE AGREEMENT
+--------------------------------------------------------------------------------
+This License is the entire agreement regarding the Software and supersedes any
+prior or contemporaneous statement, README note, badge, or marketing text
+suggesting broader rights. Any waiver or amendment is effective only if it is
+in writing and signed by the Owner.
+
+For permissions, contact the Owner in writing. Do not assume permission.
