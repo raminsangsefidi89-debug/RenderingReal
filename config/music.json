@@ -1,0 +1,24 @@
+{
+  "music": [
+    {
+      "id": "piano_loop_01",
+      "title": "Piano Loop 01 (generated)",
+      "file": "assets/music/piano_loop_01.wav",
+      "loop_sec": 16.0,
+      "min_sec": 15,
+      "max_sec": 60,
+      "enabled": true,
+      "source": "generated in-repo (pure-Python synth); replace with a licensed loop anytime"
+    },
+    {
+      "id": "piano_loop_02",
+      "title": "Piano Loop 02 (generated Am-F-C-G)",
+      "file": "assets/music/piano_loop_02.wav",
+      "loop_sec": 16.0,
+      "min_sec": 15,
+      "max_sec": 60,
+      "enabled": true,
+      "source": "generated in-repo (scripts/gen_piano_loop.py, seamless crossfade loop)"
+    }
+  ]
+}

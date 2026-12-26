@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+tmp/
+# The bundled Audio8 vendor files and emoji font are release content.
+# Only the local installer stamp is generated and should stay untracked.
+vendor/Audio8-Persian-TTS/.installed

@@ -1,0 +1,5 @@
+Pillow>=10.0
+uharfbuzz>=0.40
+freetype-py>=2.4
+fonttools>=4.40
+resvg-py>=0.2

@@ -1,0 +1,917 @@
+{
+  "images": [
+    {
+      "id": "d9b5c12751",
+      "file": "assets/media/images/d9b5c12751.webp",
+      "original_name": "IMG_20261225_104556_431.jpg",
+      "size_bytes": 334876,
+      "light": "moody",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "e1c8a71ca5",
+      "file": "assets/media/images/e1c8a71ca5.webp",
+      "original_name": "IMG_20261225_182913_348.jpg",
+      "size_bytes": 35020,
+      "light": "neutral",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "3fcc527992",
+      "file": "assets/media/images/3fcc527992.webp",
+      "original_name": "IMG_20261225_182925_674.jpg",
+      "size_bytes": 34300,
+      "light": "contrast",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "3c1cbaa396",
+      "file": "assets/media/images/3c1cbaa396.webp",
+      "original_name": "IMG_20261225_183022_520.jpg",
+      "size_bytes": 288004,
+      "light": "contrast",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "fb61a37f64",
+      "file": "assets/media/images/fb61a37f64.webp",
+      "original_name": "IMG_20261225_183120_772.jpg",
+      "size_bytes": 239516,
+      "light": "bright",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "ff7d3d5f7e",
+      "file": "assets/media/images/ff7d3d5f7e.webp",
+      "original_name": "IMG_20261225_183223_698.jpg",
+      "size_bytes": 57428,
+      "light": "moody",
+      "motion": "pan-up",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "ed2c64969f",
+      "file": "assets/media/images/ed2c64969f.webp",
+      "original_name": "IMG_20261225_183257_172.jpg",
+      "size_bytes": 253748,
+      "light": "contrast",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "9934ca9460",
+      "file": "assets/media/images/9934ca9460.webp",
+      "original_name": "IMG_20261225_183308_951.jpg",
+      "size_bytes": 24028,
+      "light": "contrast",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "ac1993a4f1",
+      "file": "assets/media/images/ac1993a4f1.webp",
+      "original_name": "IMG_20261225_183436_077.jpg",
+      "size_bytes": 29944,
+      "light": "bright",
+      "motion": "pan-up",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "5aaef43900",
+      "file": "assets/media/images/5aaef43900.webp",
+      "original_name": "IMG_20261225_183441_665.jpg",
+      "size_bytes": 147636,
+      "light": "airy",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "ad1f2e0dc2",
+      "file": "assets/media/images/ad1f2e0dc2.webp",
+      "original_name": "IMG_20261225_183450_639.jpg",
+      "size_bytes": 445020,
+      "light": "golden",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "6ecd0846d8",
+      "file": "assets/media/images/6ecd0846d8.webp",
+      "original_name": "IMG_20261225_183504_783.jpg",
+      "size_bytes": 284268,
+      "light": "moody",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "8521317372",
+      "file": "assets/media/images/8521317372.webp",
+      "original_name": "IMG_20261225_183606_186.jpg",
+      "size_bytes": 142448,
+      "light": "bright",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "5c9c42f2d4",
+      "file": "assets/media/images/5c9c42f2d4.webp",
+      "original_name": "IMG_20261225_183616_183.jpg",
+      "size_bytes": 340856,
+      "light": "contrast",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "863583c860",
+      "file": "assets/media/images/863583c860.webp",
+      "original_name": "IMG_20261225_183616_212.jpg",
+      "size_bytes": 264576,
+      "light": "moody",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "8b3d4db429",
+      "file": "assets/media/images/8b3d4db429.webp",
+      "original_name": "IMG_20261225_183622_329.jpg",
+      "size_bytes": 311708,
+      "light": "moody",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "17c97788a4",
+      "file": "assets/media/images/17c97788a4.webp",
+      "original_name": "IMG_20261225_183637_224.jpg",
+      "size_bytes": 208198,
+      "light": "bright",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "3a0e2aed6b",
+      "file": "assets/media/images/3a0e2aed6b.webp",
+      "original_name": "IMG_20261225_183637_377.jpg",
+      "size_bytes": 132126,
+      "light": "airy",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "a01170337f",
+      "file": "assets/media/images/a01170337f.webp",
+      "original_name": "IMG_20261225_183637_782.jpg",
+      "size_bytes": 133620,
+      "light": "bright",
+      "motion": "pan-up",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "64928d4b2f",
+      "file": "assets/media/images/64928d4b2f.webp",
+      "original_name": "IMG_20261225_183732_669.jpg",
+      "size_bytes": 116354,
+      "light": "warm",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "0b90297f70",
+      "file": "assets/media/images/0b90297f70.webp",
+      "original_name": "IMG_20261225_183739_414.jpg",
+      "size_bytes": 23658,
+      "light": "neutral",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "fe1a8345c4",
+      "file": "assets/media/images/fe1a8345c4.webp",
+      "original_name": "IMG_20261225_183745_569.jpg",
+      "size_bytes": 117264,
+      "light": "warm",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "bae9193ee0",
+      "file": "assets/media/images/bae9193ee0.webp",
+      "original_name": "IMG_20261225_183754_561.jpg",
+      "size_bytes": 70364,
+      "light": "bright",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "3dd61f47ab",
+      "file": "assets/media/images/3dd61f47ab.webp",
+      "original_name": "IMG_20261225_183807_548.jpg",
+      "size_bytes": 133124,
+      "light": "airy",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "65acb6fe18",
+      "file": "assets/media/images/65acb6fe18.webp",
+      "original_name": "IMG_20261225_183814_139.jpg",
+      "size_bytes": 479800,
+      "light": "contrast",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "a952b03b22",
+      "file": "assets/media/images/a952b03b22.webp",
+      "original_name": "IMG_20261225_183836_902.jpg",
+      "size_bytes": 197084,
+      "light": "warm",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "f534645e99",
+      "file": "assets/media/images/f534645e99.webp",
+      "original_name": "IMG_20261225_183839_784.jpg",
+      "size_bytes": 144746,
+      "light": "contrast",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "ba41d7cff4",
+      "file": "assets/media/images/ba41d7cff4.webp",
+      "original_name": "IMG_20261225_183855_905.jpg",
+      "size_bytes": 78334,
+      "light": "bright",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "64af8397c0",
+      "file": "assets/media/images/64af8397c0.webp",
+      "original_name": "IMG_20261225_184150_885.jpg",
+      "size_bytes": 112916,
+      "light": "golden",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "5d1a30ad10",
+      "file": "assets/media/images/5d1a30ad10.webp",
+      "original_name": "IMG_20261225_185522_952.jpg",
+      "size_bytes": 342286,
+      "light": "warm",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "db28829fda",
+      "file": "assets/media/images/db28829fda.webp",
+      "original_name": "IMG_20261225_185529_353.jpg",
+      "size_bytes": 304836,
+      "light": "neutral",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "91e42f57f6",
+      "file": "assets/media/images/91e42f57f6.webp",
+      "original_name": "IMG_20261225_185601_026.jpg",
+      "size_bytes": 282732,
+      "light": "contrast",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "83aa49aef1",
+      "file": "assets/media/images/83aa49aef1.webp",
+      "original_name": "IMG_20261225_185609_436.jpg",
+      "size_bytes": 124450,
+      "light": "warm",
+      "motion": "pan-up",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "778c79e217",
+      "file": "assets/media/images/778c79e217.webp",
+      "original_name": "IMG_20261225_185619_811.jpg",
+      "size_bytes": 249960,
+      "light": "contrast",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "efc65701c1",
+      "file": "assets/media/images/efc65701c1.webp",
+      "original_name": "IMG_20261225_185624_856.jpg",
+      "size_bytes": 190730,
+      "light": "airy",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "214fc02a3a",
+      "file": "assets/media/images/214fc02a3a.webp",
+      "original_name": "IMG_20261225_185637_370.jpg",
+      "size_bytes": 378122,
+      "light": "golden",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "d9650c06cc",
+      "file": "assets/media/images/d9650c06cc.webp",
+      "original_name": "IMG_20261225_185640_532.jpg",
+      "size_bytes": 805144,
+      "light": "moody",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "fbd952899f",
+      "file": "assets/media/images/fbd952899f.webp",
+      "original_name": "IMG_20261225_185726_101.jpg",
+      "size_bytes": 288052,
+      "light": "bright",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "45b1e807ee",
+      "file": "assets/media/images/45b1e807ee.webp",
+      "original_name": "IMG_20261225_185734_307.jpg",
+      "size_bytes": 81508,
+      "light": "bright",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "b80dc4c192",
+      "file": "assets/media/images/b80dc4c192.webp",
+      "original_name": "IMG_20261225_185847_070.jpg",
+      "size_bytes": 229066,
+      "light": "moody",
+      "motion": "pan-up",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "f0f333aa17",
+      "file": "assets/media/images/f0f333aa17.webp",
+      "original_name": "IMG_20261225_185850_792.jpg",
+      "size_bytes": 40810,
+      "light": "cool",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "5a43498b62",
+      "file": "assets/media/images/5a43498b62.webp",
+      "original_name": "IMG_20261225_185853_534.jpg",
+      "size_bytes": 422076,
+      "light": "cool",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "664d13ae91",
+      "file": "assets/media/images/664d13ae91.webp",
+      "original_name": "IMG_20261225_185937_035.jpg",
+      "size_bytes": 145776,
+      "light": "moody",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "c3142b1637",
+      "file": "assets/media/images/c3142b1637.webp",
+      "original_name": "IMG_20261225_185943_730.jpg",
+      "size_bytes": 324496,
+      "light": "contrast",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "5f6508e21d",
+      "file": "assets/media/images/5f6508e21d.webp",
+      "original_name": "IMG_20261225_185948_401.jpg",
+      "size_bytes": 322592,
+      "light": "moody",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "8e057eabf3",
+      "file": "assets/media/images/8e057eabf3.webp",
+      "original_name": "IMG_20261225_190033_128.jpg",
+      "size_bytes": 261936,
+      "light": "moody",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "5829966d66",
+      "file": "assets/media/images/5829966d66.webp",
+      "original_name": "IMG_20261225_190042_518.jpg",
+      "size_bytes": 145868,
+      "light": "bright",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "97266338a2",
+      "file": "assets/media/images/97266338a2.webp",
+      "original_name": "IMG_20261225_190044_610.jpg",
+      "size_bytes": 76644,
+      "light": "airy",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "b472dd5aba",
+      "file": "assets/media/images/b472dd5aba.webp",
+      "original_name": "IMG_20261225_190049_456.jpg",
+      "size_bytes": 424098,
+      "light": "warm",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "1504e7c11c",
+      "file": "assets/media/images/1504e7c11c.webp",
+      "original_name": "IMG_20261225_190054_835.jpg",
+      "size_bytes": 183816,
+      "light": "contrast",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "9f59f7f2e4",
+      "file": "assets/media/images/9f59f7f2e4.webp",
+      "original_name": "IMG_20261225_190102_608.jpg",
+      "size_bytes": 147724,
+      "light": "bright",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "0fe1ca4ea3",
+      "file": "assets/media/images/0fe1ca4ea3.webp",
+      "original_name": "IMG_20261225_190108_863.jpg",
+      "size_bytes": 262578,
+      "light": "bright",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "4105a16649",
+      "file": "assets/media/images/4105a16649.webp",
+      "original_name": "IMG_20261225_190117_078.jpg",
+      "size_bytes": 207310,
+      "light": "moody",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "4ba7beb3b2",
+      "file": "assets/media/images/4ba7beb3b2.webp",
+      "original_name": "IMG_20261225_190119_486.jpg",
+      "size_bytes": 77712,
+      "light": "golden",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "2a23ac1a2b",
+      "file": "assets/media/images/2a23ac1a2b.webp",
+      "original_name": "IMG_20261225_190144_247.jpg",
+      "size_bytes": 252670,
+      "light": "cool",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "9350de6af1",
+      "file": "assets/media/images/9350de6af1.webp",
+      "original_name": "IMG_20261225_190151_820.jpg",
+      "size_bytes": 205658,
+      "light": "neutral",
+      "motion": "push-in",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "31e0cd7ed2",
+      "file": "assets/media/images/31e0cd7ed2.webp",
+      "original_name": "IMG_20261225_190156_562.jpg",
+      "size_bytes": 78084,
+      "light": "neutral",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "e1577f5493",
+      "file": "assets/media/images/e1577f5493.webp",
+      "original_name": "IMG_20261225_190201_088.jpg",
+      "size_bytes": 136198,
+      "light": "golden",
+      "motion": "drift",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    },
+    {
+      "id": "cb6f78c7b4",
+      "file": "assets/media/images/cb6f78c7b4.webp",
+      "original_name": "Paveh.jpg",
+      "size_bytes": 428104,
+      "light": "golden",
+      "motion": "pull-out",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center",
+      "safe_note": "Keep the subject out of the top/bottom IG UI bands; text sits centred in the safe frame.",
+      "source": "import_photos (WebP q82, <=1920px)"
+    }
+  ],
+  "videos": [
+    {
+      "id": "story_bg_1s-Q4iaDSNzLMPrddwPYtGmP7bWZmEesf",
+      "file": "assets/media/videos/story_bg_1s-Q4iaDSNzLMPrddwPYtGmP7bWZmEesf.mp4",
+      "original_name": "Dokhtaari_liquid-glass_loop_v4_2.mp4",
+      "size_bytes": 2738025,
+      "light": "neutral",
+      "motion": "still",
+      "tags": [
+        "story-background"
+      ],
+      "text_safe_zone": "center",
+      "source": "Drive 1s-Q4iaDSNzLMPrddwPYtGmP7bWZmEesf / repo Dokhtaari_liquid-glass_loop_v4_2.mp4"
+    },
+    {
+      "id": "bff669c3f4",
+      "file": "assets/media/videos/bff669c3f4.mp4",
+      "original_name": "VID_20261225_185934_473.mp4",
+      "size_bytes": 3333679,
+      "light": "neutral",
+      "motion": "still",
+      "tags": [
+        "photo-sc",
+        "import"
+      ],
+      "text_safe_zone": "center"
+    }
+  ]
+}
