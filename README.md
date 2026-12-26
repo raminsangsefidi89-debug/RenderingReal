@@ -131,3 +131,25 @@ The standalone voice worker lives in the sibling repo **RenderingVoic**
 MP4 plus `cover.jpg` (first frame) and attaches both to that release. Zernio publish then
 fetches the release asset URL with the same token and publishes immediately
 (`publishNow: true`, no confirmation).
+
+## License — proprietary, owner only
+
+This repository is **proprietary**. It is **not open source** and it is not
+published under MIT/Apache/GPL or any other open-source license.
+
+Copyright (c) 2025-2026 **raminsangsefidi89-debug** — All Rights Reserved.
+
+Nobody except the owner (and people the owner has authorised **in writing**)
+may copy, clone, download, fork, run, use, modify, distribute, or publish this
+code, its media library, its fonts, its prompts, or its outputs. Public
+visibility on GitHub grants **no** rights. See [`LICENSE`](LICENSE) for the full
+terms (including enforcement and termination).
+
+Third-party parts keep their own licenses: `vendor/Audio8-Persian-TTS` is
+Apache-2.0 (see its own `LICENSE` / `NOTICE`), and the bundled fonts remain under
+their own font licenses.
+
+> **فارسی:** این مخزن اختصاصی است و هیچ لایسنس اوپن‌سورسی ندارد. کپی، دانلود،
+> فورک، اجرا، استفاده، تغییر یا انتشار آن — کد، مدیا، فونت، پرامپت و خروجی —
+> بدون اجازه کتبی مالک ممنوع است. مشاهده عمومی مخزن هیچ حقی ایجاد نمی‌کند.
+> متن کامل: [`LICENSE`](LICENSE)
