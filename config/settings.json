@@ -1,0 +1,61 @@
+{
+  "render": {
+    "default_ratio": "9:16",
+    "allowed_ratios": ["9:16", "4:5", "1:1", "16:9"],
+    "resolution_note": "HD output; 9:16 = 1080x1920"
+  },
+  "text": {
+    "font_id": "doran",
+    "font_weight": 800,
+    "font_note": "Doran ExtraBold is the default; size is relative (4.0% of frame height, auto-shrinks for long parts)",
+    "color": "#ffffff",
+    "per_part_sec": 5,
+    "part_chars": 180,
+    "max_lines": 6
+  },
+  "brand": {
+    "text": "DOKHTAARI",
+    "font_id": "doran",
+    "size": null,
+    "position": "bottom-left",
+    "italic": true,
+    "note": "No @ sign. Small italic, inside the Instagram safe frame."
+  },
+  "vocal": {
+    "enabled_by_default": false,
+    "applies_to": ["reel"],
+    "requires_voice_mode": true,
+    "note": "Stories NEVER get a vocal. Reels only, and only when voice mode is on (--vocal).",
+    "settings": {
+      "model": "ArminRahimi/Audio8-TTS-Persian",
+      "language": "fa",
+      "temperature": 0.8,
+      "seed": 1234,
+      "reference_audio": "",
+      "reference_text": ""
+    }
+  },
+  "reel": {
+    "music_mode": "random",
+    "single_music_id": "piano_loop_01"
+  },
+  "story": {
+    "background_video": "assets/media/videos/story_bg_1s-Q4iaDSNzLMPrddwPYtGmP7bWZmEesf.mp4",
+    "background_drive_id": "1s-Q4iaDSNzLMPrddwPYtGmP7bWZmEesf",
+    "music_mode": "random",
+    "single_music_id": "piano_loop_01",
+    "default_per_day": 4,
+    "overflow": "queue_next_day"
+  },
+  "drive": {
+    "media_folder_id": "1G-NB2d2yj0T9HiQNtGUsUSBEmxHDov4l"
+  },
+  "publish": {
+    "zernio_dry_run": false,
+    "dryRun": false,
+    "publishNow": true,
+    "confirmation": false,
+    "note": "Free publishing: publishNow is always true, no confirmation step.",
+    "platform": "instagram"
+  }
+}

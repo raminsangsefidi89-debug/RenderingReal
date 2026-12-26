@@ -1,0 +1,11 @@
+{
+  "media_folder_id": "1G-NB2d2yj0T9HiQNtGUsUSBEmxHDov4l",
+  "story_background_file_id": "1s-Q4iaDSNzLMPrddwPYtGmP7bWZmEesf",
+  "snapshot": {
+    "taken": "2026-12-25",
+    "count": 61,
+    "images": 60,
+    "videos": 1,
+    "note": "Sync with the upload command (agent lists the folder with the Drive connector, downloads each file, then runs scripts/add_media.py upload)."
+  }
+}
