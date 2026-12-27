@@ -81,8 +81,13 @@ def motion_filter(preset, width, height, total_sec, light=''):
     elif preset == 'pan-up':
         z = "1.18"
         x, y = ctr_x, "(ih-ih/zoom)*(1-on/out)"
-    else:  # still
-        return pre + (f",{light}" if light else '')
+    else:  # still: no camera move — but still at the canvas size. (The 2x
+        # pre-scale above exists only for zoompan; returning it directly made
+        # still-photo reels 2160x3840 with the overlay shrunk into the
+        # top-left quadrant.)
+        still = (f"scale={width}:{height}:force_original_aspect_ratio=increase,"
+                 f"crop={width}:{height}")
+        return still + (f",{light}" if light else '')
     vf = pre + f",zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={width}x{height}:fps=30"
     if light:
         vf += f",{light}"
@@ -188,9 +193,12 @@ def build_overlay(part_text, width, height, opts):
         my = int(height * (1 - SAFE_MARGIN)) - bsize
         brand_layer = Image.new('RGBA', (width, height), (0, 0, 0, 0))
         bpainter.draw_line(brand_layer, brand, mx, my + bsize, brand_rgb, shadow=True)
-        brand_layer = _shear_x(brand_layer.crop((0, max(0, my - bsize), width, height)), -0.18)
-        # recompose at same place
-        img.paste(brand_layer, (0, 0), brand_layer)
+        # Shear a strip around the brand for the italic slant, then paste it
+        # back at the SAME offset. (It used to paste at (0, 0), which put the
+        # brand at the TOP-left instead of bottom-left.)
+        strip_top = max(0, my - bsize)
+        brand_layer = _shear_x(brand_layer.crop((0, strip_top, width, height)), -0.18)
+        img.paste(brand_layer, (0, strip_top), brand_layer)
 
     return img
 
@@ -231,6 +239,10 @@ def render(opts):
     W, H, _ = SIZE_PRESETS.get(opts.get('ratio', '9:16'), SIZE_PRESETS['9:16'])
     text = (opts.get('text') or '').strip()
     mode = opts.get('mode', 'reel')
+    # Brand watermark is reels-only (owner rule): stories never carry it,
+    # even when the job/config supplies a brand.
+    if mode != 'reel':
+        opts = {**opts, 'brand': ''}
     per_part = float(opts.get('per_part_sec', PER_PART_SEC))
 
     parts = split_into_parts(text, PART_CHARS) if text else ['']
@@ -312,7 +324,7 @@ def render(opts):
 def _build_audio(raw_path, opts, total, tmp):
     music = opts.get('music')
     args = []
-    if not music or not os.path.exists(music):
+    if not music or (not str(music).startswith(('http://', 'https://')) and not os.path.exists(music)):
         # silent track so the container still has audio
         return ['-f', 'lavfi', '-i', f'anullsrc=r=44100:cl=stereo:d={total:.2f}']
     looped = os.path.join(tmp, 'music_loop.wav')
