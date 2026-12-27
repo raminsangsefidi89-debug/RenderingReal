@@ -63,28 +63,32 @@ jobs:
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Rendered by RenderingReel"
           gh release upload "$TAG" out/reel.mp4 out/cover.jpg --clobber
 
-      # Signed progress callback to the Shift worker (HMAC-SHA256 over
-      # "<unix_ts>.<body>", header x-shift-signature). Dormant until the
-      # owner sets vars.SHIFT_CALLBACK_URL + secrets.SHIFT_CALLBACK_SECRET
-      # on this repo and the same secret on the Worker; the per-minute cron
-      # poll reconciles the job either way.
-      - name: Callback to Shift worker (signed)
+      # Progress callback to the Shift worker: finishes the job seconds
+      # faster than the per-minute cron poll. URL defaults to the live
+      # Worker (override with vars.SHIFT_CALLBACK_URL). If
+      # secrets.SHIFT_CALLBACK_SECRET is set here AND the same secret on
+      # the Worker, the request is HMAC-signed; otherwise the Worker runs
+      # in verify-mode and confirms the outcome itself against the GitHub
+      # API (Release asset exists / Actions run conclusion), so no manual
+      # secret setup is required for the callback to work.
+      - name: Callback to Shift worker
         if: ${{ !cancelled() }}
         env:
-          SHIFT_CALLBACK_URL: ${{ vars.SHIFT_CALLBACK_URL }}
+          SHIFT_CALLBACK_URL: ${{ vars.SHIFT_CALLBACK_URL || 'https://ramin.sansone.workers.dev/api/shift/callback' }}
           SHIFT_CALLBACK_SECRET: ${{ secrets.SHIFT_CALLBACK_SECRET }}
           TAG: ${{ inputs.tag }}
           REPO: ${{ github.repository }}
           OUTCOME: ${{ job.status }}
+          RUN_ID: ${{ github.run_id }}
         run: |
-          if [ -z "$SHIFT_CALLBACK_URL" ] || [ -z "$SHIFT_CALLBACK_SECRET" ]; then
-            echo "Shift callback not configured (vars.SHIFT_CALLBACK_URL / secrets.SHIFT_CALLBACK_SECRET); cron poll will reconcile."
-            exit 0
-          fi
           JOB_ID=$(printf '%s' "$TAG" | sed -E 's/^(shift|audio)-//')
           BASE="https://github.com/$REPO/releases/download/$TAG"
           if [ "$OUTCOME" = "success" ]; then STATUS="done"; else STATUS="failed"; fi
-          BODY=$(printf '{"jobId":"%s","tag":"%s","status":"%s","videoUrl":"%s/reel.mp4","coverUrl":"%s/cover.jpg","audioUrl":""}' "$JOB_ID" "$TAG" "$STATUS" "$BASE" "$BASE")
-          TS=$(date +%s)
-          SIG=$(printf '%s.%s' "$TS" "$BODY" | openssl dgst -sha256 -hmac "$SHIFT_CALLBACK_SECRET" | awk '{print $NF}')
-          curl -sS -m 30 -X POST "$SHIFT_CALLBACK_URL" -H 'content-type: application/json' -H "x-shift-timestamp: $TS" -H "x-shift-signature: $SIG" -d "$BODY" || true
+          BODY=$(printf '{"jobId":"%s","tag":"%s","status":"%s","runId":%s,"videoUrl":"%s/reel.mp4","coverUrl":"%s/cover.jpg","audioUrl":""}' "$JOB_ID" "$TAG" "$STATUS" "$RUN_ID" "$BASE" "$BASE")
+          if [ -n "$SHIFT_CALLBACK_SECRET" ]; then
+            TS=$(date +%s)
+            SIG=$(printf '%s.%s' "$TS" "$BODY" | openssl dgst -sha256 -hmac "$SHIFT_CALLBACK_SECRET" | awk '{print $NF}')
+            curl -sS -m 30 -X POST "$SHIFT_CALLBACK_URL" -H 'content-type: application/json' -H "x-shift-timestamp: $TS" -H "x-shift-signature: $SIG" -d "$BODY" || true
+          else
+            curl -sS -m 30 -X POST "$SHIFT_CALLBACK_URL" -H 'content-type: application/json' -d "$BODY" || true
+          fi
