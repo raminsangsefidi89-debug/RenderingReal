@@ -91,7 +91,10 @@ def main():
     if music:
         music_meta = music if isinstance(music, dict) else next(
             (t for t in cfg['music'] if t['id'] == music), {})
-        music_path = os.path.join(ROOT, music_meta.get('file', ''))
+        music_file = music_meta.get('file', '')
+        # Direct http(s) URLs (added from the site's music catalog) go straight
+        # to ffmpeg; repo-relative paths resolve against the checkout root.
+        music_path = music_file if music_file.startswith(('http://', 'https://')) else os.path.join(ROOT, music_file)
 
     if mode == 'story':
         # Story: fixed bg video + story text; loop length = music loop.
